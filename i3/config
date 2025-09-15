@@ -48,8 +48,16 @@ bindsym $mod+Return exec kitty
 # kill focused window
 bindsym $mod+Shift+q kill
 
+# mail
+bindsym $mod+m exec thunderbird
+
 # Browser
 bindsym $mod+b exec firefox
+
+# Brightness controls
+
+bindsym $mod+F6 exec brightnessctl set +10%
+bindsym $mod+F5 exec brightnessctl set 10%-
 
 # A more modern dmenu replacement is rofi:
 bindsym $mod+d exec "rofi -show run"
